@@ -38,7 +38,7 @@ cd balloon-VERSION
 Starting with version 2.0.0, balloon uses a Makefile.
 When in the sourcecode directory you can just run `make build` to build balloon.
 The `build` target automatically resolves all sourcecode dependencies like node modules or php libraries, runs all tests, fixes code style and generates the apidocs.
-If you want to ommit some step (not recommended) there are also independent targets for each step:
+If you want to ommit any steps (not recommended) there are also independent targets for each step:
   * `make npm`
   * `make composer`
   * `make phpunit`
