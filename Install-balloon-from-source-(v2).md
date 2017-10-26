@@ -15,9 +15,9 @@ git clone https://github.com/gyselroth/balloon.git
  ```
 * download zip
 ```bash
-wget https://github.com/gyselroth/balloon/archive/master.zip
-unzip master.zip
-cd balloon-master
+wget https://github.com/gyselroth/balloon/archive/v2.zip
+unzip v2.zip
+cd balloon-v2
 ```
 * download and extract zip or tarball of the desired VERSION from the release page
   * zip
@@ -34,7 +34,7 @@ cd balloon-VERSION
 ```
 
 ## Build
-balloon uses a Makefile.
+Starting with version 2.0.0, balloon uses a Makefile.
 When in the sourcecode directory you can just run `make build` to build balloon.
 The `build` target automatically resolves all sourcecode dependencies like node modules or php libraries, runs all tests, fixes code style and generates the apidocs.
 If you want to ommit some step (not recommended) there are also independent targets for each step:
