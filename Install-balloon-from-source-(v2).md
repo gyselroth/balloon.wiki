@@ -11,7 +11,8 @@ There are several ways to download the balloon sourcecode
 * git clone
 ```bash
 git clone https://github.com/gyselroth/balloon.git
- cd balloon
+cd balloon
+git checkout v2
  ```
 * download zip
 ```bash
