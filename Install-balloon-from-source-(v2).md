@@ -1,4 +1,4 @@
-This procedure applies for balloon version >= 2.0.0
+**This procedure applies for balloon version >= 2.0.0 only.**
 
 ## Requirements
 To install and build balloon from source you need - besides the software mentioned in the README.md - the following software:
